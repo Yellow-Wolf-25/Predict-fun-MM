@@ -1,0 +1,7 @@
+bot/target/
+*.bak
+data/*.csv
+scripts/deploy_vercel.sh
+.env
+*.env
+secrets.rs
